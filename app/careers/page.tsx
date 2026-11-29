@@ -2,8 +2,8 @@ import { ContentTheme } from '@/components/shared/content-theme';
 import type { Metadata } from 'next';
 import Careers from './careers.mdx';
 import { PageIntro, PageAction } from '@/components/pages/page-intro';
-import { JsonLd } from '@/src/components/seo/JsonLd';
-import { createPageMetadata, getBreadcrumbJsonLd } from '@/src/lib/seo';
+import { JsonLd } from '@/app/seo/JsonLd';
+import { createPageMetadata, getBreadcrumbJsonLd } from '@/lib/seo';
 
 export const metadata: Metadata = createPageMetadata({
   title: 'Careers — Engineering Culture & Voice AI Research',

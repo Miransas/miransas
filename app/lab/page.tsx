@@ -4,8 +4,8 @@ import Link from 'next/link';
 import { ArrowUpRight } from 'lucide-react';
 import { HeroEnter, Reveal } from '@/components/shared/reval';
 import CrystalizedBall from '@/components/visuals/crystalized-ball';
-import { JsonLd } from '@/src/components/seo/JsonLd';
-import { createPageMetadata, getBreadcrumbJsonLd } from '@/src/lib/seo';
+import { JsonLd } from '@/app/seo/JsonLd';
+import { createPageMetadata, getBreadcrumbJsonLd } from '@/lib/seo';
 
 export const metadata: Metadata = createPageMetadata({
   title: 'Lab — Visual Systems, Shaders & Voice Interaction',
@@ -54,7 +54,7 @@ export default function LabPage() {
             An evolving collection of engineering experiments, visual systems, and ideas we&apos;re exploring.
           </p>
         </HeroEnter>
-      <ContentTheme>
+        <ContentTheme>
 
           <section
             aria-labelledby="featured-study"
@@ -128,7 +128,7 @@ export default function LabPage() {
               ))}
             </div>
           </section>
-      </ContentTheme>
+        </ContentTheme>
       </div>
     </div>
   );

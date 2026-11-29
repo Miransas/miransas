@@ -1,12 +1,12 @@
 import type { Metadata } from 'next';
 import { SupportView } from '@/components/support/SupportView';
 import { SUPPORT_FAQ_ITEMS } from '@/lib/support-faq';
-import { JsonLd } from '@/src/components/seo/JsonLd';
+import { JsonLd } from '@/app/seo/JsonLd';
 import {
   SITE_URL,
   createPageMetadata,
   getBreadcrumbJsonLd,
-} from '@/src/lib/seo';
+} from '@/lib/seo';
 
 export const metadata: Metadata = createPageMetadata({
   title: 'Support',

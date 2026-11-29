@@ -4,8 +4,8 @@ import Link from 'next/link';
 import Projects from './projects.mdx';
 import { PageIntro, PageAction } from '@/components/pages/page-intro';
 import { Reveal } from '@/components/shared/reval';
-import { JsonLd } from '@/src/components/seo/JsonLd';
-import { createPageMetadata, getBreadcrumbJsonLd } from '@/src/lib/seo';
+import { JsonLd } from '@/app/seo/JsonLd';
+import { createPageMetadata, getBreadcrumbJsonLd } from '@/lib/seo';
 
 export const metadata: Metadata = createPageMetadata({
   title: 'Projects — Miralas Voice AI, Binboi & Systems',

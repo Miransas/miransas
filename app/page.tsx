@@ -17,13 +17,13 @@ import {
   ModelResearch,
   VoiceInfrastructure,
 } from '@/components/shared/engineering-progress';
-import { JsonLd } from '@/src/components/seo/JsonLd';
+import { JsonLd } from '@/app/seo/JsonLd';
 import {
   DEFAULT_DESCRIPTION,
   DEFAULT_TITLE,
   createPageMetadata,
   getHomeJsonLd,
-} from '@/src/lib/seo';
+} from '@/lib/seo';
 
 export const metadata: Metadata = createPageMetadata({
   title: DEFAULT_TITLE,

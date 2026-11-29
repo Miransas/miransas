@@ -13,8 +13,8 @@ import {
   getRawMdx,
   readingMinutes,
 } from '@/lib/news';
-import { JsonLd } from '@/src/components/seo/JsonLd';
-import { createPageMetadata, getBreadcrumbJsonLd } from '@/src/lib/seo';
+import { JsonLd } from '@/app/seo/JsonLd';
+import { createPageMetadata, getBreadcrumbJsonLd } from '@/lib/seo';
 
 export const metadata: Metadata = createPageMetadata({
   title: 'News & Engineering Notes — Voice AI & Miralas',

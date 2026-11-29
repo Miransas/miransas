@@ -1,1 +1,1 @@
-export * from '@/src/components/seo/JsonLd';
+export * from '@/app/seo/JsonLd';

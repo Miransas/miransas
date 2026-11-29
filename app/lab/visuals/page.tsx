@@ -4,8 +4,8 @@ import Link from 'next/link';
 import { ArrowLeft } from 'lucide-react';
 import { HeroEnter } from '@/components/shared/reval';
 import { VisualPlayground } from '@/components/visuals/visual-playground';
-import { JsonLd } from '@/src/components/seo/JsonLd';
-import { createPageMetadata, getBreadcrumbJsonLd } from '@/src/lib/seo';
+import { JsonLd } from '@/app/seo/JsonLd';
+import { createPageMetadata, getBreadcrumbJsonLd } from '@/lib/seo';
 
 export const metadata: Metadata = createPageMetadata({
   title: 'Visual Playground — Crystal Field Particle Study',
@@ -43,9 +43,9 @@ export default function LabVisualsPage() {
             Explore light, motion and particle behavior. Choose an appearance, adjust the pace, or let the system move on its own.
           </p>
         </HeroEnter>
-      <ContentTheme>
+        <ContentTheme>
           <VisualPlayground />
-      </ContentTheme>
+        </ContentTheme>
       </div>
     </div>
   );

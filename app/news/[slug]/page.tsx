@@ -24,13 +24,13 @@ import {
 } from '@/lib/news';
 import { extractToc } from '@/lib/toc';
 import { FaGithub } from 'react-icons/fa6';
-import { JsonLd } from '@/src/components/seo/JsonLd';
+import { JsonLd } from '@/app/seo/JsonLd';
 import {
   SITE_NAME,
   SITE_URL,
   createPageMetadata,
   getBreadcrumbJsonLd,
-} from '@/src/lib/seo';
+} from '@/lib/seo';
 
 export const dynamicParams = false;
 

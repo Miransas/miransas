@@ -1,12 +1,12 @@
 import type { Metadata } from 'next';
 import { ContactView } from '@/components/contact/ContactView';
-import { JsonLd } from '@/src/components/seo/JsonLd';
+import { JsonLd } from '@/app/seo/JsonLd';
 import {
   SITE_NAME,
   SITE_URL,
   createPageMetadata,
   getBreadcrumbJsonLd,
-} from '@/src/lib/seo';
+} from '@/lib/seo';
 
 export const metadata: Metadata = createPageMetadata({
   title: 'Contact',

@@ -1,6 +1,6 @@
 import type { MetadataRoute } from 'next';
 import { getAllNews } from '@/lib/news';
-import { SITE_URL } from '@/src/lib/seo';
+import { SITE_URL } from '@/lib/seo';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const news = getAllNews();

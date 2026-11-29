@@ -21,14 +21,14 @@ import NoticeModal from '../components/provider/site-modal';
 import { GoogleAnalytics } from '../components/provider/google-analytics';
 import { PageTransition } from '../components/provider/page-transition';
 import { ThemeProvider } from '../components/provider/theme-provider';
-import { JsonLd } from '@/src/components/seo/JsonLd';
+import { JsonLd } from '@/app/seo/JsonLd';
 import {
   DEFAULT_DESCRIPTION,
   DEFAULT_TITLE,
   SITE_NAME,
   SITE_URL,
   getOrganizationJsonLd,
-} from '@/src/lib/seo';
+} from '@/lib/seo';
 
 // ── Fonts ─────────────────────────────────────────────────────────────────
 const jakarta = Plus_Jakarta_Sans({

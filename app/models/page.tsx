@@ -1,13 +1,13 @@
 import { Suspense } from 'react';
 import type { Metadata } from 'next';
 import { ModelsView } from '@/components/models/ModelsView';
-import { JsonLd } from '@/src/components/seo/JsonLd';
+import { JsonLd } from '@/app/seo/JsonLd';
 import {
   SITE_NAME,
   SITE_URL,
   createPageMetadata,
   getBreadcrumbJsonLd,
-} from '@/src/lib/seo';
+} from '@/lib/seo';
 
 const MODELS_DESCRIPTION =
   'Explore the open-source audio models behind Miralas: Chatterbox Multilingual TTS, Uzbek speech research, ACE-Step 1.5 music generation, and Stable Audio Open SFX.';
