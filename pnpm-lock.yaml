@@ -60,8 +60,8 @@ importers:
         specifier: ^0.5.2
         version: 0.5.2
       cobe:
-        specifier: 2.0.1
-        version: 2.0.1
+        specifier: 2.1.0
+        version: 2.1.0
       dotenv:
         specifier: ^18.0.10
         version: 18.0.10
@@ -2994,8 +2994,8 @@ packages:
     engines: {node: '>=22'}
     hasBin: true
 
-  cobe@2.0.1:
-    resolution: {integrity: sha512-aaa6vcIlaC8C1SF50LDH0Anybo/EAXnrxqe+bwvr4+YUtZydqjeBjTTD7ziCCkbRrRGSns3I3F6cZsf3W+L+ag==}
+  cobe@2.1.0:
+    resolution: {integrity: sha512-SeuXUbk4woQiazPQgNlwpDn/s+F3l6J7mSQGgCW10A6U5EiWDsKTdvKqY7fP6v/WJxSZWo0zPBRwNlqbQyLuMg==}
 
   code-block-writer@13.0.3:
     resolution: {integrity: sha512-Oofo0pq3IKnsFtuHqSF7TqBfr71aeyZDVJ0HpmqB7FBM2qEigL0iPONSCZSO9pE9dZTAxANe5XHG9Uy0YMv8cg==}
@@ -8630,7 +8630,7 @@ snapshots:
 
   cn@0.5.2: {}
 
-  cobe@2.0.1: {}
+  cobe@2.1.0: {}
 
   code-block-writer@13.0.3: {}
 
