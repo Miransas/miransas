@@ -22,7 +22,7 @@
     "@mdx-js/react": "^3.1.1",
     "@neondatabase/serverless": "^1.2.1",
     "@next/mdx": "^16.4.6",
-    "@paper-design/shaders-react": "^0.0.82",
+    "@paper-design/shaders-react": "^0.0.84",
     "@react-three/drei": "^10.7.9",
     "@react-three/fiber": "^9.8.2",
     "@tanstack/react-router": "^1.170.46",
