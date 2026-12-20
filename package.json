@@ -28,7 +28,7 @@
     "@tanstack/react-router": "^1.171.0",
     "@tiptap/extension-color": "^3.32.0",
     "@tiptap/extension-text-style": "^3.32.0",
-    "@tiptap/react": "^3.32.0",
+    "@tiptap/react": "^3.35.2",
     "@tiptap/starter-kit": "^3.35.2",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
