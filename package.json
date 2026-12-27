@@ -21,7 +21,7 @@
     "@mdx-js/loader": "^3.1.1",
     "@mdx-js/react": "^3.1.1",
     "@neondatabase/serverless": "^1.2.2",
-    "@next/mdx": "^16.5.1",
+    "@next/mdx": "^16.5.3",
     "@paper-design/shaders-react": "^0.0.84",
     "@react-three/drei": "^10.7.9",
     "@react-three/fiber": "^9.8.2",
